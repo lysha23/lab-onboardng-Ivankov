@@ -1,0 +1,142 @@
+АУДИТ КОМПЬЮТЕРА
+Дата и время: 04.12.2026  2:55:33,67
+========================================
+Получение сведений о системе...
+Операционная система: Майкрософт Windows 11 Pro
+Версия ОС: 10.0.22631
+Процессор: 12th Gen Intel(R) Core(TM) i5-12400F
+Всего памяти, ГБ: 31,84
+Свободно памяти, ГБ: 6,76
+Диск C, всего ГБ: 110,37
+Диск C, свободно ГБ: 10,88
+
+Сбор списка установленных программ...
+УСТАНОВЛЕННЫЕ ПРОГРАММЫ
+﻿AntiCheatExpert
+Apex Legends
+ATK HUB3.2.34
+BatteryHub Taskbar
+Buckshot Roulette
+Cloudflare One Client
+Common Desktop Agent
+Copilot
+Corsair Device Control Service
+Corsair Device Control Service Bundle
+CurseForge
+Discord
+draw.io 32.8.0
+ENE Video Capture Box HAL
+ENE_AIC_Marvell_HAL
+ENE_DRAM_RGB_AIO
+ENE_EHD_M2_HAL
+ENE_External_Device_HAL
+ENE_MousePad_HAL
+ENE_X_AIC_HAL
+GBT_Dynamic_Lighting_Lib_UC 25.07.21.01
+GBT_MB_Update
+GBT_RGB_Sync_Control 26.10.14.01
+GBT_rgbMotherboard_UC 26.10.14.01
+GIGABYTE Control Center 26.10.21.01
+GIGABYTE Storage Library
+GRYPHLINK
+Happ - Proxy Utility 4.7.2(636)
+Legacy Launcher Stable, версия 1.169.4.0
+Microsoft .NET Host - 8.0.33 (x64)
+Microsoft .NET Host FX Resolver - 8.0.33 (x64)
+Microsoft .NET Runtime - 8.0.33 (x64)
+Microsoft Edge
+Microsoft OneDrive
+Microsoft Update Health Tools
+Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.6161
+Microsoft Visual C++ 2010  x64 Redistributable - 10.0.40219
+Microsoft Visual C++ 2010  x86 Redistributable - 10.0.40219
+Microsoft Visual C++ 2022 X64 Additional Runtime - 14.51.36247
+Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.51.36247
+Microsoft Visual C++ 2022 X86 Additional Runtime - 14.51.36247
+Microsoft Visual C++ 2022 X86 Minimum Runtime - 14.51.36247
+Microsoft Visual C++ v14 Redistributable (x64) - 14.51.36247
+Microsoft Visual C++ v14 Redistributable (x86) - 14.51.36247
+Microsoft Windows Desktop Runtime - 8.0.33 (x64)
+NVIDIA AIUser Container
+NVIDIA App 11.0.9.585
+NVIDIA App driver settings
+NVIDIA Backend
+NVIDIA Container
+NVIDIA FrameView SDK 1.9.12728.38614306
+NVIDIA Install Application
+NVIDIA LocalSystem Container
+NVIDIA MessageBus 3 for NvApp
+NVIDIA NvDLISR
+NVIDIA Session Container
+NVIDIA ShadowPlay 11.0.9.0
+NVIDIA Telemetry Client
+NVIDIA User Container
+NVIDIA Virtual Audio 4.92.0.0
+NVIDIA Watchdog Plugin for NvContainer
+NVIDIA Графический драйвер 610.88
+Opera Stable 141.0.6089.33
+Outplayed
+Overwolf
+Patriot Viper M2 SSD RGB
+qBittorrent
+R.E.P.O.
+Radmin VPN 2.1.2
+Riot Client 
+Riot Vanguard
+Roblox Player
+
+ПРОВЕРКА БАЗОВОГО ПО
+
+Категория: Офисный пакет
+Подходящая программа не обнаружена.
+Рекомендуется установить LibreOffice или согласованный офисный пакет.
+
+Категория: Браузер
+Выполнено. Найдено:
+Microsoft Edge
+Среда выполнения Microsoft Edge WebView2 Runtime
+
+Категория: Просмотр PDF
+Подходящая программа не обнаружена.
+Рекомендуется установить SumatraPDF или Foxit Reader.
+
+Категория: Архиватор
+Подходящая программа не обнаружена.
+Рекомендуется установить 7-Zip или WinRAR.
+
+Категория: антивирус
+Выполнено: активен встроенный Microsoft Defender.
+
+Edge может быть компонентом Windows, а не результатом настройки.
+Просмотр PDF в браузере возможен; отдельный PDF-просмотрщик выбран как офисный стандарт.
+
+ПРОГРАММЫ ДЛЯ ДОПОЛНИТЕЛЬНОЙ ПРОВЕРКИ
+
+Игровое ПО
+Проверьте необходимость следующих программ:
+Patriot Viper M2 SSD RGB
+Riot Client 
+Riot Vanguard
+Steam
+Verbatim_SureFireGaming_Product
+WD P40 Game Drive
+
+Торрент-клиенты
+Проверьте необходимость следующих программ:
+qBittorrent
+
+Мессенджеры
+Проверьте необходимость следующих программ:
+Discord
+
+Развлечения и оформление
+Совпадений не найдено.
+
+Совпадение по названию не доказывает ненужность программы.
+Рекомендации не являются указанием удалить ПО.
+Необходимость программ определяет администратор с учётом рабочих задач.
+
+========================================
+Проверено категорий базового ПО: 5
+Рекомендаций: 6
+Отчёт сохранён: C:\Users\dosca\Downloads\audit-test\pc_report.txt
